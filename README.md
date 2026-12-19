@@ -1,1 +1,1 @@
-# -zbek-T-rk
+# Özbek-Türk
